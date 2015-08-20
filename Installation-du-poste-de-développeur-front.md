@@ -4,11 +4,13 @@ Installer la version la plus récente de Node.js à l'adresse suivante: https://
 # Grunt
 Grunt est un outil pour la création de tâches automatisée JavaScript.
 
+  
 * Installation
 
 npm install -g grunt-cli
 TODO
 
+  
 * Configuration du Gruntfile.js
 
 TODO
