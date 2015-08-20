@@ -1,53 +1,55 @@
 # Node.js
-Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
 
 # Grunt
-Grunt est un outil pour la création de tâches automatisée JavaScript.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Grunt est un outil pour la création de tâches automatisée JavaScript.
 
   
-* Installation
+&nbsp;&nbsp;&nbsp;**Installation**
 
-npm install -g grunt-cli
-TODO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm install -g grunt-cli
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
 
-  
-* Configuration du Gruntfile.js
+    
 
-TODO
+&nbsp;&nbsp;&nbsp;**Configuration du Gruntfile.js**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
 
 # Jshint
-JSLint est un outil d'analyse statique du code source JavaScript
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;JSLint est un outil d'analyse statique du code source JavaScript
 
-* Installation
+&nbsp;&nbsp;&nbsp;**Installation**
 
-npm install -g jshint
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm install -g jshint
 
-TODO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
+    
 
 # Karma
-Karma est un lanceur de tests JavaScript
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karma est un lanceur de tests JavaScript
 
-* Installation
+&nbsp;&nbsp;&nbsp;**Installation**
 
-npm install karma --save-dev
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm install karma --save-dev
 
-npm install karma-jasmine karma-chrome-launcher --save-dev
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm install karma-jasmine karma-chrome-launcher --save-dev
 
-TODO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
 
-* Configuration de karma.conf.js
+&nbsp;&nbsp;&nbsp;**Configuration de karma.conf.js**
 
-TODO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
 
 # Jasmine
-Jasmin est un framework de test javascript
-* Installation
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Jasmin est un framework de test javascript
 
-npm install -g jasmine
+&nbsp;&nbsp;&nbsp;**Installation**
 
-TODO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm install -g jasmine
 
-* Fonctionnement
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
+&nbsp;&nbsp;&nbsp;**Fonctionnement**
          
          describe("nomDeMaFonction()", function() { 
              it("Cas d'utilisation 1", function() {
