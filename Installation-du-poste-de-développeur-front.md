@@ -1,8 +1,8 @@
 # Node.js
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
+Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
 
 # Grunt
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Grunt est un outil pour la création de tâches automatisée JavaScript.
+Grunt est un outil pour la création de tâches automatisée JavaScript.
 
   
 &nbsp;&nbsp;&nbsp;**Installation**
@@ -17,7 +17,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
 
 # Jshint
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;JSLint est un outil d'analyse statique du code source JavaScript
+JSLint est un outil d'analyse statique du code source JavaScript
 
 &nbsp;&nbsp;&nbsp;**Installation**
 
@@ -27,7 +27,7 @@
     
 
 # Karma
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Karma est un lanceur de tests JavaScript
+Karma est un lanceur de tests JavaScript
 
 &nbsp;&nbsp;&nbsp;**Installation**
 
@@ -42,7 +42,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
 
 # Jasmine
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Jasmin est un framework de test javascript
+Jasmin est un framework de test javascript
 
 &nbsp;&nbsp;&nbsp;**Installation**
 
