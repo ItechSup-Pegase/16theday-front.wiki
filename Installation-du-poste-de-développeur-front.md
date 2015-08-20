@@ -19,6 +19,7 @@ JSLint est un outil d'analyse statique du code source JavaScript
 * Installation
 
 npm install -g jshint
+
 TODO
 
 # Karma
