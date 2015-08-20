@@ -45,7 +45,6 @@ TODO
 
 * Fonctionnement
          
-         require (monFichierjs.js);
          describe("nomDeMaFonction()", function() { 
              it("Cas d'utilisation 1", function() {
                  var a = 12;
