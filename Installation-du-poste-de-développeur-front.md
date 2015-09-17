@@ -1,6 +1,16 @@
 # Node.js
 Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
 
+# Organisation du répertoire
+
+dist (dossier)
+src (dossier) [répertoire pour dev]
+test (dossier) [répertoire pour rédiger les tests jamines]
+Gruntfile.js
+package.json
+karma.conf.js
+
+
 # Grunt
 Grunt est un outil pour la création de tâches automatisée JavaScript.
 
@@ -23,12 +33,10 @@ Grunt est un outil pour la création de tâches automatisée JavaScript.
          "karma-firefox-launcher": "~0.1.3",
          "karma-ie-launcher": "~0.1",
          "karma-jasmine": "~0.1.5",
-         "karma-phantomjs-launcher": "~0.1.2",
          "karma": "~0.10.9",
          "karma-story-reporter": "~0.2.2",
          "grunt-karma": "~0.6.2",
-         "grunt-cli": "~0.1.13",
-         "karma-sauce-launcher": "~0.1.8"
+         "grunt-cli": "~0.1.13"
       }
     }
 
@@ -47,6 +55,7 @@ Grunt est un outil pour la création de tâches automatisée JavaScript.
       grunt.loadNpmTasks('grunt-contrib-uglify');
       grunt.loadNpmTasks('grunt-contrib-watch');
       grunt.loadNpmTasks('grunt-contrib-jshint');
+      grunt.loadNpmTasks('grunt-karma');
 
       var jsSrc = ['src/**/*.js'];
       var jsDist = 'dist/built.js';
@@ -78,11 +87,17 @@ Grunt est un outil pour la création de tâches automatisée JavaScript.
       scripts: {
         files: 'src/**/*.js',
         tasks: ['jshint','concat','uglify']
+      },
+    karma: {
+      unit: {
+          configFile: 'karma.conf.js',
+          singleRun: true
       }
+    }
     }
      });
 
-     grunt.registerTask('default', ['jshint','concat','uglify','watch']);
+     grunt.registerTask('default', ['jshint','concat','uglify', 'karma', 'watch']);
        };
 
 
@@ -97,7 +112,7 @@ Karma est un lanceur de tests JavaScript
 
      module.exports = function (config) {
       config.set({
-    basePath : '../',
+    basePath : './',
 
     // Fix for "JASMINE is not supported anymore" warning
     frameworks : ["jasmine"],
@@ -111,7 +126,6 @@ Karma est un lanceur de tests JavaScript
     browsers : ['Chrome'],
 
     junitReporter : {
-      outputFile : 'test_out/unit.xml',
       suite      : 'unit'
       //...
     }
@@ -121,24 +135,24 @@ Karma est un lanceur de tests JavaScript
 # Jasmine
 Jasmin est un framework de test javascript
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ecrire une fichier.js dans le dossier test en suivant le model suivant
 &nbsp;&nbsp;&nbsp;**Fonctionnement**
          
          describe("nomDeMaFonction()", function() { 
              it("Cas d'utilisation 1", function() {
                  var a = 12;
-                 var b = a;
-                 var result = nomDeMaFonction(a,b);
-                 expect(result).toEqual(17);
+                 expect(a).toEqual(12);
              });
+             //Cas d'erreur à corriger
              it("Cas d'utilisation 2", function() {
-                 var a = b;
                  var b = 3;
-                 var result = nomDeMaFonction(a,b);
-                 expect(result).toEqual(2);
+                 expect(b).toEqual(2);
              });
          };
 
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dans l'invite de commande, en vous plaçant à la racine du projet, faire un: grunt   
+
+
+PS: "karma-sauce-launcher": "~0.1.8", phantomJS
