@@ -1,6 +1,8 @@
 # Node.js
 Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
 
+Vérifier votre variable d'environnement PATH.
+
 # Organisation du répertoire
 
 dist (dossier)
