@@ -17,7 +17,18 @@ Grunt est un outil pour la création de tâches automatisée JavaScript.
          "grunt-contrib-concat": "^0.5.1",
          "grunt-contrib-jshint": "^0.11.2",
          "grunt-contrib-uglify": "^0.9.2",
-         "grunt-contrib-watch": "^0.6.1"
+         "grunt-contrib-watch": "^0.6.1",
+         "karma-script-launcher": "~0.1.0",
+         "karma-chrome-launcher": "~0.1.2",
+         "karma-firefox-launcher": "~0.1.3",
+         "karma-ie-launcher": "~0.1",
+         "karma-jasmine": "~0.1.5",
+         "karma-phantomjs-launcher": "~0.1.2",
+         "karma": "~0.10.9",
+         "karma-story-reporter": "~0.2.2",
+         "grunt-karma": "~0.6.2",
+         "grunt-cli": "~0.1.13",
+         "karma-sauce-launcher": "~0.1.8"
       }
     }
 
@@ -75,33 +86,40 @@ Grunt est un outil pour la création de tâches automatisée JavaScript.
        };
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dans l'invite de commande, en vous plaçant à la racine du projet, faire un: grunt   
-
-
 # Jshint
 JSLint est un outil d'analyse statique du code source JavaScript  
 
 # Karma
 Karma est un lanceur de tests JavaScript
 
-&nbsp;&nbsp;&nbsp;**Installation**
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm install karma --save-dev
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm install karma-jasmine karma-chrome-launcher --save-dev
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
-
 &nbsp;&nbsp;&nbsp;**Configuration de karma.conf.js**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
+
+     module.exports = function (config) {
+      config.set({
+    basePath : '../',
+
+    // Fix for "JASMINE is not supported anymore" warning
+    frameworks : ["jasmine"],
+
+    files : [
+      'test/*.js'
+    ],
+
+    autoWatch : true,
+
+    browsers : ['Chrome'],
+
+    junitReporter : {
+      outputFile : 'test_out/unit.xml',
+      suite      : 'unit'
+      //...
+    }
+      });
+    }
 
 # Jasmine
 Jasmin est un framework de test javascript
-
-&nbsp;&nbsp;&nbsp;**Installation**
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm install -g jasmine
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
 &nbsp;&nbsp;&nbsp;**Fonctionnement**
@@ -120,3 +138,7 @@ Jasmin est un framework de test javascript
                  expect(result).toEqual(2);
              });
          };
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dans l'invite de commande, en vous plaçant à la racine du projet, faire un: grunt   
