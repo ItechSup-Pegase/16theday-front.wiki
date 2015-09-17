@@ -4,10 +4,15 @@ Installer la version la plus récente de Node.js à l'adresse suivante: https://
 # Organisation du répertoire
 
 dist (dossier)
+
 src (dossier) [répertoire pour dev]
+
 test (dossier) [répertoire pour rédiger les tests jamines]
+
 Gruntfile.js
+
 package.json
+
 karma.conf.js
 
 
