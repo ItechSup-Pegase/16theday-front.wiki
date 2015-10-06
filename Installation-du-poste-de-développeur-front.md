@@ -5,7 +5,7 @@ Vérifier votre variable d'environnement PATH. //Vérifier quoi ?
 
 # Organisation du répertoire
 
-dist (dossier)
+dist (dossier) [Répertoire pour quoi?]
 
 src (dossier) [répertoire pour dev]
 
