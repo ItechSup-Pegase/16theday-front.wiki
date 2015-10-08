@@ -204,4 +204,4 @@ LESS est un langage dynamique de génération de feuilles de style
 
 Le résultat est écrit dans le fichier style.css dean dist/style.
 
-PS: "karma-sauce-launcher": "~0.1.8", phantomJS; Créer des dossiers /js; proposer Firefox ou chrome
+PS: "karma-sauce-launcher": "~0.1.8", phantomJS; Créer des dossiers /js; proposer Firefox ou chrome; Laisser variable path par default?
