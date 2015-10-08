@@ -63,56 +63,62 @@ Lancer la commande
 
 
 
-module.exports = function(grunt) {
+ module.exports = function(grunt) {
 
-      grunt.loadNpmTasks('grunt-contrib-concat');
-      grunt.loadNpmTasks('grunt-contrib-uglify');
-      grunt.loadNpmTasks('grunt-contrib-watch');
-      grunt.loadNpmTasks('grunt-contrib-jshint');
-      grunt.loadNpmTasks('grunt-karma');
+    grunt.loadNpmTasks('grunt-contrib-concat');
+    grunt.loadNpmTasks('grunt-contrib-uglify');
+    grunt.loadNpmTasks('grunt-contrib-watch');
+    grunt.loadNpmTasks('grunt-contrib-jshint');
+    grunt.loadNpmTasks('grunt-karma');
 
-      var jsSrc = ['src/**/*.js'];
-      var jsDist = 'dist/built.js';
+    var jsSrc = ['src/**/*.js'];
+    var jsDist = 'dist/built.js';
+    var testFiles = ['test/**/*.js', 'test/*.js'];
+    var allFiles = ['Gruntfile.js', 'src/**/*.js', 'test/**/*.js', 'src/*.js', 'test/*.js'];
 
-
-      grunt.initConfig({
-        jshint: {
-          files: ['Gruntfile.js', 'src/**/*.js', 'test/**/*.js'],
-        },
-        concat: {
-          options: {
-            separator: ';',
-          },
-      compile: { // On renomme vu qu'on n'a pas de mode dev/dist. Dist étant une autre tâche : uglify
-        src: jsSrc, // Vu qu'on doit l'utiliser deux fois, autant en faire une variable.
-        dest: jsDist // Il existe des hacks plus intéressants mais ce n'est pas le sujet du post.
-      }
-    },
-    uglify: {
-      options: {
-        separator: ';',
+    // Configuration de Grunt
+    grunt.initConfig({
+      jshint: {
+        files: allFiles,
       },
-      compile: {
-        src: jsSrc,
-        dest: jsDist
-      }
-    },
-    karma: {
-        unit: {
-          configFile: 'karma.conf.js',
-          singleRun: true
+      concat: {
+        options: {
+          separator: ';',
+        },
+        compile: { // On renomme vu qu'on n'a pas de mode dev/dist. Dist étant une autre tâche : uglify
+          src: jsSrc, // Vu qu'on doit l'utiliser deux fois, autant en faire une variable.
+          dest: jsDist // Il existe des hacks plus intéressants mais ce n'est pas le sujet du post.
         }
       },
-    watch: {
-      scripts: {
-        files: 'src/**/*.js',
-        tasks: ['jshint','concat','uglify']
+      uglify: {
+        options: {
+          separator: ';',
+        },
+        compile: {
+          src: jsSrc,
+          dest: jsDist
+        }
+      },
+      watch: {
+        scripts: {
+          files: allFiles,
+          tasks: ['jshint','concat','uglify']
+        },
+        tests: {
+          files: testFiles,
+          tasks: ['karma']
+        },
+      },
+      karma: {
+        unit: {
+            configFile: 'karma.conf.js',
+            singleRun: true
+        }
       }
-    }
     });
 
-      grunt.registerTask('default', ['jshint','concat','uglify','karma','watch']);
-    };
+    grunt.registerTask('default', ['jshint','concat','uglify', 'karma', 'watch']);
+  };
 
 # Jshint
 JSLint est un outil d'analyse statique du code source JavaScript  
@@ -165,7 +171,7 @@ Jasmin est un framework de test javascript
 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dans l'invite de commande, en vous plaçant à la racine du projet, faire un: grunt   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dans l'invite de commande, en vous plaçant à la racine du projet, faire un: grunt --force
 
 
 PS: "karma-sauce-launcher": "~0.1.8", phantomJS
