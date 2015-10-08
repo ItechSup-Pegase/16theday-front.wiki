@@ -1,4 +1,5 @@
-Installer GIT au préalable
+
+Installer GIT au préalable : https://git-scm.com/
 
 # Node.js
 Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
