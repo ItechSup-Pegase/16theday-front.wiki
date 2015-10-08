@@ -65,9 +65,10 @@ Lancer la commande
 
 
 
- module.exports = function(grunt) {
+     module.exports = function(grunt) {
 
     grunt.loadNpmTasks('grunt-contrib-concat');
+    grunt.loadNpmTasks('grunt-contrib-less');
     grunt.loadNpmTasks('grunt-contrib-uglify');
     grunt.loadNpmTasks('grunt-contrib-watch');
     grunt.loadNpmTasks('grunt-contrib-jshint');
@@ -82,6 +83,13 @@ Lancer la commande
     grunt.initConfig({
       jshint: {
         files: allFiles,
+      },
+      less: {
+        development: {
+          files: {
+            "dist/style/style.css": "style/style.less"
+          }
+        }
       },
       concat: {
         options: {
@@ -110,6 +118,10 @@ Lancer la commande
           files: testFiles,
           tasks: ['karma']
         },
+        css: {
+          files: '**/*.less',
+          tasks: ['less']
+        }
       },
       karma: {
         unit: {
@@ -119,9 +131,8 @@ Lancer la commande
       }
     });
 
-    grunt.registerTask('default', ['jshint','concat','uglify', 'karma', 'watch']);
-  };
-
+    grunt.registerTask('default', ['jshint','concat','uglify', 'karma', 'less', 'watch']);
+    };
 # Jshint
 JSLint est un outil d'analyse statique du code source JavaScript  
 
