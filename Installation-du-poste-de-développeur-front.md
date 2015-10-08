@@ -1,21 +1,20 @@
 # Node.js
 Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
 
-Vérifier votre variable d'environnement PATH. //Vérifier quoi ?
-
+Vérifier votre variable d'environnement PATH : Panneau de configuration/Système/Paramètres système avancés
 # Organisation du répertoire
 
-dist (dossier) [Répertoire pour code compilé]
+dist (créer dossier vide) [Répertoire pour code compilé]
 
-src (dossier) [répertoire pour dev]
+src (créer dossier vide) [répertoire pour dev]
 
-test (dossier) [répertoire pour rédiger les tests jamines]
+test (créer dossier vide) [répertoire pour rédiger les tests jamines]
 
-Gruntfile.js
+Gruntfile.js (créer fichier vide)
 
-package.json
+package.json (créer fichier vide)
 
-karma.conf.js
+karma.conf.js (créer fichier vide)
 
 
 # Grunt
