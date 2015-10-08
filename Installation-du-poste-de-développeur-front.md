@@ -63,7 +63,7 @@ Lancer la commande
 
 
 
-    module.exports = function(grunt) {
+module.exports = function(grunt) {
 
       grunt.loadNpmTasks('grunt-contrib-concat');
       grunt.loadNpmTasks('grunt-contrib-uglify');
@@ -75,14 +75,14 @@ Lancer la commande
       var jsDist = 'dist/built.js';
 
 
-     grunt.initConfig({
-    jshint: {
-      files: ['Gruntfile.js', 'src/**/*.js', 'test/**/*.js'],
-    },
-    concat: {
-      options: {
-        separator: ';',
-      },
+      grunt.initConfig({
+        jshint: {
+          files: ['Gruntfile.js', 'src/**/*.js', 'test/**/*.js'],
+        },
+        concat: {
+          options: {
+            separator: ';',
+          },
       compile: { // On renomme vu qu'on n'a pas de mode dev/dist. Dist étant une autre tâche : uglify
         src: jsSrc, // Vu qu'on doit l'utiliser deux fois, autant en faire une variable.
         dest: jsDist // Il existe des hacks plus intéressants mais ce n'est pas le sujet du post.
@@ -97,23 +97,22 @@ Lancer la commande
         dest: jsDist
       }
     },
+    karma: {
+        unit: {
+          configFile: 'karma.conf.js',
+          singleRun: true
+        }
+      },
     watch: {
       scripts: {
         files: 'src/**/*.js',
         tasks: ['jshint','concat','uglify']
-      },
-    karma: {
-      unit: {
-          configFile: 'karma.conf.js',
-          singleRun: true
       }
     }
-    }
-     });
+    });
 
-     grunt.registerTask('default', ['jshint','concat','uglify', 'karma', 'watch']);
-       };
-
+      grunt.registerTask('default', ['jshint','concat','uglify','karma','watch']);
+    };
 
 # Jshint
 JSLint est un outil d'analyse statique du code source JavaScript  
