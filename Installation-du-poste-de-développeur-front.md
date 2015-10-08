@@ -1,7 +1,11 @@
+Installer GIT au préalable
+
 # Node.js
 Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
 
 Vérifier que votre variable d'environnement PATH pointe vers le repertoire de node.js : Panneau de configuration/Système/Paramètres système avancés/ Variables d'environnement
+Vérifier également que votre variable d'environnement PATH pointe vers le repertoire de GIT
+
 # Organisation du répertoire
 
 dist (créer dossier vide) [Répertoire pour code compilé]
