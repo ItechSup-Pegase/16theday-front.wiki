@@ -171,7 +171,8 @@ Jasmin est un framework de test javascript
 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dans l'invite de commande, en vous plaçant à la racine du projet, faire un: grunt --force
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dans l'invite de commande, en vous plaçant à la racine du projet, faire un: 
+       grunt --force
 
 
 PS: "karma-sauce-launcher": "~0.1.8", phantomJS
