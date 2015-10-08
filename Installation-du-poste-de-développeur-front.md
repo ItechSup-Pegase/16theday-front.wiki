@@ -81,6 +81,7 @@ Lancer la commande
 
     // Configuration de Grunt
     grunt.initConfig({
+      pkg: grunt.file.readJSON('package.json'),
       jshint: {
         files: allFiles,
       },
