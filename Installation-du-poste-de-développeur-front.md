@@ -51,6 +51,10 @@ Grunt est un outil pour la création de tâches automatisée JavaScript.
 
 &nbsp;&nbsp;&nbsp;**Configuration du Gruntfile.js**
 
+Lancer la commande 
+
+        npm install -g grunt-cli
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A la racine du projet créer un fichier Gruntfile.js
 
 
