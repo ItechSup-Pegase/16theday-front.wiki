@@ -14,6 +14,7 @@ src (créer dossier vide) [répertoire pour dev]
 
 test (créer dossier vide) [répertoire pour rédiger les tests jamines]
 
+style (créer dossier vide) avec un fichier style.less vide
 Gruntfile.js (créer fichier vide)
 
 package.json (créer fichier vide)
@@ -38,6 +39,7 @@ Grunt est un outil pour la création de tâches automatisée JavaScript.
          "grunt-contrib-jshint": "^0.11.2",
          "grunt-contrib-uglify": "^0.9.2",
          "grunt-contrib-watch": "^0.6.1",
+         "grunt-contrib-less": "^1.0.1",
          "karma-script-launcher": "~0.1.0",
          "karma-chrome-launcher": "~0.1.2",
          "karma-firefox-launcher": "~0.1.3",
