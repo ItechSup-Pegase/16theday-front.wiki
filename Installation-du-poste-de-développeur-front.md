@@ -181,7 +181,7 @@ Jasmin est un framework de test javascript
                  var b = 3;
                  expect(b).toEqual(2);
              });
-         };
+         });
 
 
 
