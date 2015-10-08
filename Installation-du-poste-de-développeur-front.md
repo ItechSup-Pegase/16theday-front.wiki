@@ -12,9 +12,10 @@ dist (créer dossier vide) [Répertoire pour code compilé]
 
 src (créer dossier vide) [répertoire pour dev]
 
+src/style (créer dossier vide dans src) avec un fichier style.less vide
+
 test (créer dossier vide) [répertoire pour rédiger les tests jamines]
 
-style (créer dossier vide) avec un fichier style.less vide
 Gruntfile.js (créer fichier vide)
 
 package.json (créer fichier vide)
@@ -77,7 +78,7 @@ Lancer la commande
     var jsSrc = ['src/**/*.js'];
     var jsDist = 'dist/built.js';
     var testFiles = ['test/**/*.js', 'test/*.js'];
-    var allFiles = ['Gruntfile.js', 'src/**/*.js', 'test/**/*.js', 'src/*.js', 'test/*.js'];
+    var allFiles = ['Gruntfile.js', 'src/**/*.js', 'src/*.js'];
 
     // Configuration de Grunt
     grunt.initConfig({
@@ -88,7 +89,7 @@ Lancer la commande
       less: {
         development: {
           files: {
-            "dist/style/style.css": "style/style.less"
+            "dist/style/style.css": "src/style/style.less"
           }
         }
       },
@@ -117,7 +118,7 @@ Lancer la commande
         },
         tests: {
           files: testFiles,
-          tasks: ['karma']
+          tasks: ['karma', ]
         },
         css: {
           files: '**/*.less',
@@ -189,5 +190,17 @@ Jasmin est un framework de test javascript
        
         grunt --force
 
+# LESS
+LESS est un langage dynamique de génération de feuilles de style
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ecrire dans le fichier style.less
+         
+		@black: #000;
+		body{
+			font: @black;  
+		}  
+
+
+Le résultat est écrit dans le fichier style.css dean dist/style.
 
 PS: "karma-sauce-launcher": "~0.1.8", phantomJS
