@@ -9,13 +9,15 @@ Vérifier également que votre variable d'environnement PATH pointe vers le repe
 
 # Organisation du répertoire
 
-dist (créer dossier vide) [Répertoire pour code compilé]
+build (créer dossier vide) [Répertoire pour code compilé]
 
 src (créer dossier vide) [répertoire pour dev]
 
-src/style (créer dossier vide dans src) avec un fichier style.less vide
+src/style (créer dossier vide dans src) 
 
 test (créer dossier vide) [répertoire pour rédiger les tests jamines]
+
+style.less vide dans le dossier src/style
 
 Gruntfile.js (créer fichier vide)
 
@@ -79,7 +81,7 @@ Lancer la commande
     grunt.loadNpmTasks('grunt-karma');
 
     var jsSrc = ['src/**/*.js'];
-    var jsDist = 'dist/built.js';
+    var jsDist = 'build/built.js';
     var testFiles = ['test/**/*.js', 'test/*.js'];
     var allFiles = ['Gruntfile.js', 'src/**/*.js', 'src/*.js'];
 
@@ -92,7 +94,7 @@ Lancer la commande
       less: {
         development: {
           files: {
-            "dist/style/style.css": "src/style/style.less"
+            "build/style/style.css": "src/style/style.less"
           }
         }
       },
@@ -204,6 +206,6 @@ LESS est un langage dynamique de génération de feuilles de style
 		}  
 
 
-Le résultat est écrit dans le fichier style.css dean dist/style.
+Le résultat est écrit dans le fichier style.css dean build/style.
 
 PS: "karma-sauce-launcher": "~0.1.8", phantomJS; Créer des dossiers /js; proposer Firefox ou chrome; Laisser variable path par default?
