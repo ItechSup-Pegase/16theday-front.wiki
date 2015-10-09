@@ -19,7 +19,7 @@ Grunt est un outil pour la création de tâches automatisée JavaScript.
   
 &nbsp;&nbsp;&nbsp;**Installation**
 
-Lancer la commande 
+En vous plaçant dans le répertoire récupéré, lancer la commande
 
         npm install    
 
