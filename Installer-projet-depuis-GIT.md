@@ -3,7 +3,7 @@ Installer GIT au préalable : https://git-scm.com/
 
 Récupérer le projet en entrant la commande : 
 
-        git pull https://github.com/ItechSup-Pegase/16theday-front.git
+        git clone https://github.com/ItechSup-Pegase/16theday-front.git
 
 # Node.js
 Installer la version la plus récente de Node.js à l'adresse suivante: https://nodejs.org/
